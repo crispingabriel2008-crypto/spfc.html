@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>São Paulo FC</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #E20E0E;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        header img {
+            width: 80px;
+            vertical-align: middle;
+        }
+        header h1 {
+            display: inline-block;
+            margin-left: 10px;
+            font-size: 2rem;
+        }
+        nav {
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        nav a:hover, nav a:focus {
+            background-color: #E20E0E;
+            transform: scale(1.05);
+            outline: 3px solid #fff;
+            outline-offset: 2px;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+            text-align: center;
+        }
+        h2 {
+            color: #E20E0E;
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 15px;
+            flex: 1 1 250px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .card:hover, .card:focus-within {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .galeria img {
+            max-width: 300px;
+            margin: 10px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+        .galeria img:hover, .galeria img:focus {
+            transform: scale(1.1);
+            outline: 3px solid #E20E0E;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #E20E0E;
+            color: white;
+            padding: 10px 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn:hover, .btn:focus {
+            background-color: #B00A0A;
+            transform: scale(1.05);
+            outline: 3px solid #fff;
+            outline-offset: 2px;
+        }
+        footer {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/pt/9/9a/S%C3%A3o_Paulo_FC.png" 
+             alt="Escudo oficial do São Paulo Futebol Clube">
+        <h1>São Paulo FC</h1>
+    </header>
+
+    <nav aria-label="Menu principal">
+        <a href="#historia">História</a>
+        <a href="#titulos">Títulos</a>
+        <a href="#jogadores">Jogadores</a>
+        <a href="#galeria">Galeria</a>
+    </nav>
+
+    <section id="historia" role="main" aria-label="História do São Paulo FC">
+        <h2>História</h2>
+        <p>O São Paulo Futebol Clube, fundado em 25 de janeiro de 1930, é um dos clubes mais tradicionais do Brasil. Conhecido por sua torcida apaixonada, conquistas nacionais e internacionais, o clube se destaca pelo estádio do Morumbi e por revelar grandes talentos para o futebol mundial.</p>
+        <a class="btn" href="https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_Futebol_Clube" target="_blank">
+        Saiba mais sobre a história do São Paulo FC
+        </a>
+    </section>
+
+    <section id="titulos" aria-label="Títulos do São Paulo FC">
+        <h2>Títulos</h2>
+        <div class="cards">
+            <div class="card" tabindex="0">
+                <h3>Campeonato Brasileiro</h3>
+                <p>6 vezes campeão</p>
+            </div>
+            <div class="card" tabindex="0">
+                <h3>Copa Libertadores</h3>
+                <p>3 vezes campeão</p>
+            </div>
+            <div class="card" tabindex="0">
+                <h3>Mundial de Clubes</h3>
+                <p>3 vezes campeão</p>
+            </div>
+            <div class="card" tabindex="0">
+                <h3>Copa do Brasil</h3>
+                <p>1 vez campeão</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="jogadores" aria-label="Jogadores do São Paulo FC">
+        <h2>Jogadores</h2>
+        <div class="cards">
+            <div class="card" tabindex="0">
+                <h3>Rogério Ceni</h3>
+                <p>Goleiro lendário e maior ídolo da história do clube.</p>
+            </div>
+            <div class="card" tabindex="0">
+                <h3>Kaká</h3>
+                <p>Meia talentoso, formado na base do São Paulo FC.</p>
+            </div>
+            <div class="card" tabindex="0">
+                <h3>Denilson</h3>
+                <p>Atacante rápido e habilidoso, destaque nos anos 90.</p>
+            </div>
+            <div class="card" tabindex="0">
+                <h3>Lucio</h3>
+                <p>Defensor sólido que também brilhou na Seleção Brasileira.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" aria-label="Galeria de imagens do São Paulo FC">
+        <h2>Galeria</h2>
+        <div class="galeria">
+            <img src="https://upload.wikimedia.org/wikipedia/pt/1/11/Morumbi.JPG" 
+                 alt="Vista aérea do Estádio do Morumbi durante jogo" tabindex="0">
+            <img src="https://upload.wikimedia.org/wikipedia/pt/c/cd/SPFC_2019.jpg" 
+                 alt="Torcida do São Paulo FC no estádio" tabindex="0">
+            <img src="https://upload.wikimedia.org/wikipedia/pt/0/00/SPFC_2010.jpg" 
+                 alt="Jogadores do São Paulo FC em campo" tabindex="0">
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 São Paulo FC | Site feito para estudo</p>
+    </footer>
+
+</body>
+</html>
